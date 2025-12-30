@@ -1,0 +1,19 @@
+# Python virtual environments
+market_rl/market_venv/
+venv/
+
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# PyTorch / large binaries
+*.dll
+*.lib
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints

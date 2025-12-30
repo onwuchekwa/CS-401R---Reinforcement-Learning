@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/donso/OneDrive - Brigham Young University/Documents/C
+  S 401R Codes/market_rl/mlruns/354278341621961339/0d8b7bd770994ff4bef880d7bfb33180/artifacts
+end_time: 1764475038294
+entry_point_name: ''
+experiment_id: '354278341621961339'
+lifecycle_stage: active
+run_id: 0d8b7bd770994ff4bef880d7bfb33180
+run_name: eval_dqn_final
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764475038129
+status: 3
+tags: []
+user_id: donso
